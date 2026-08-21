@@ -1,0 +1,93 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "deshop",
+  "colors": {
+    "primary": "#16A34A",
+    "light": "#07C983",
+    "dark": "#15803D"
+  },
+  "favicon": "/favicon.ico",
+  "navigation": {
+    "pages": [
+      {
+        "group": "Getting Started",
+        "pages": ["index"]
+      },
+      {
+        "group": "Core Concepts",
+        "pages": ["concepts/markets-events"]
+      },
+      {
+        "group": "Market Data",
+        "pages": ["market-data/overview"]
+      },
+      {
+        "group": "Trading",
+        "pages": ["trading/overview"]
+      },
+      {
+        "group": "Programs",
+        "pages": ["programs/referral-program"]
+      },
+      {
+        "group": "Resources",
+        "pages": [
+          "resources/contracts",
+          "resources/blockchain-data",
+          "resources/error-codes"
+        ]
+      }
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Home",
+          "href": "/",
+          "icon": "book-open-cover"
+        },
+        {
+          "anchor": "Main Site",
+          "href": "https://deshop.space",
+          "icon": "book-open-cover"
+        }
+      ]
+    }
+  },
+  "logo": {
+    "light": "/logo/light.jpg",
+    "dark": "/logo/dark.jpg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "https://deshop.space/support"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Dashboard",
+      "href": "https://deshop.space"
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity",
+      "mcp",
+      "cursor",
+      "vscode"
+    ]
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/ZhongMingYang00",
+      "github": "https://github.com/deshopfun/deshop",
+      "telegram": "https://t.me/deshop_tech_updates"
+    }
+  }
+}
