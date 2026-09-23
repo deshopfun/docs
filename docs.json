@@ -9,54 +9,161 @@
   },
   "favicon": "/favicon.ico",
   "navigation": {
-    "pages": [
+    "languages": [
       {
-        "group": "Getting Started",
-        "pages": ["index"]
-      },
-      {
-        "group": "Core Concepts",
-        "pages": ["concepts/markets-events"]
-      },
-      {
-        "group": "Market Data",
-        "pages": ["market-data/overview"]
-      },
-      {
-        "group": "Trading",
-        "pages": ["trading/overview"]
-      },
-      {
-        "group": "Programs",
-        "pages": ["programs/referral-program"]
-      },
-      {
-        "group": "Resources",
-        "pages": [
-          "resources/contracts",
-          "resources/blockchain-data",
-          "resources/error-codes"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Home",
-          "href": "/",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Main Site",
-          "href": "https://deshop.space",
-          "icon": "book-open-cover"
+        "language": "en",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": ["index", "tech", "journeys", "why", "5-minutes-to-go"]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/product",
+              "concepts/order",
+              "concepts/position",
+              "concepts/resolution",
+              "concepts/role"
+            ]
+          },
+          {
+            "group": "Market Data",
+            "pages": [
+              "market-data/feature",
+              "market-data/price",
+              "market-data/realtime",
+              "market-data/comparison"
+            ]
+          },
+          {
+            "group": "Trading",
+            "pages": [
+              "trading/flow",
+              "trading/support-chain",
+              "trading/order-status-tracking",
+              "trading/fees",
+              "trading/security"
+            ]
+          },
+          {
+            "group": "Programs",
+            "pages": [
+              "programs/listing-standard",
+              "programs/fee-model",
+              "programs/promotion",
+              "programs/data-feedback",
+              "programs/referral-program"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "resources/community",
+              "resources/contribution",
+              "resources/faq",
+              "resources/glossary"
+            ]
+          }
+        ],
+        "global": {
+          "anchors": [
+            {
+              "anchor": "Home",
+              "href": "/",
+              "icon": "book-open-cover"
+            },
+            {
+              "anchor": "Main Site",
+              "href": "https://deshop.space",
+              "icon": "book-open-cover"
+            }
+          ]
         }
-      ]
-    }
+      },
+      {
+        "language": "cn",
+        "groups": [
+          {
+            "group": "入门",
+            "pages": [
+              "zh/index",
+              "zh/tech",
+              "zh/journeys",
+              "zh/why",
+              "zh/5-minutes-to-go"
+            ]
+          },
+          {
+            "group": "核心概念",
+            "pages": [
+              "zh/concepts/product",
+              "zh/concepts/order",
+              "zh/concepts/position",
+              "zh/concepts/resolution",
+              "zh/concepts/role"
+            ]
+          },
+          {
+            "group": "市场数据",
+            "pages": [
+              "zh/market-data/feature",
+              "zh/market-data/price",
+              "zh/market-data/realtime",
+              "zh/market-data/comparison"
+            ]
+          },
+          {
+            "group": "交易",
+            "pages": [
+              "zh/trading/flow",
+              "zh/trading/support-chain",
+              "zh/trading/order-status-tracking",
+              "zh/trading/fees",
+              "zh/trading/security"
+            ]
+          },
+          {
+            "group": "计划",
+            "pages": [
+              "zh/programs/listing-standard",
+              "zh/programs/fee-model",
+              "zh/programs/promotion",
+              "zh/programs/data-feedback",
+              "zh/programs/referral-program"
+            ]
+          },
+          {
+            "group": "资源",
+            "pages": [
+              "zh/resources/community",
+              "zh/resources/contribution",
+              "zh/resources/faq",
+              "zh/resources/glossary"
+            ]
+          }
+        ],
+        "global": {
+          "anchors": [
+            {
+              "anchor": "首页",
+              "href": "/zh",
+              "icon": "book-open-cover"
+            },
+            {
+              "anchor": "官网",
+              "href": "https://deshop.space",
+              "icon": "book-open-cover"
+            }
+          ]
+        }
+      }
+    ]
   },
   "logo": {
-    "light": "/logo/light.jpg",
-    "dark": "/logo/dark.jpg"
+    "size": 20,
+    "light": "/logo/deshop-logo.svg",
+    "dark": "/logo/deshop-logo.svg"
   },
   "navbar": {
     "links": [
