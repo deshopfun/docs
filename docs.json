@@ -3,9 +3,9 @@
   "theme": "mint",
   "name": "deshop",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#0284C7",
+    "light": "#38BDF8",
+    "dark": "#0369A1"
   },
   "favicon": "/favicon.ico",
   "navigation": {
@@ -28,7 +28,7 @@
             ]
           },
           {
-            "group": "Market Data",
+            "group": "Discovery & Pricing",
             "pages": [
               "market-data/feature",
               "market-data/price",
@@ -37,7 +37,7 @@
             ]
           },
           {
-            "group": "Trading",
+            "group": "Buying & Paying",
             "pages": [
               "trading/flow",
               "trading/support-chain",
@@ -47,13 +47,11 @@
             ]
           },
           {
-            "group": "Programs",
+            "group": "Seller Guide",
             "pages": [
               "programs/listing-standard",
               "programs/fee-model",
-              "programs/promotion",
-              "programs/data-feedback",
-              "programs/referral-program"
+              "programs/promotion"
             ]
           },
           {
@@ -105,7 +103,7 @@
             ]
           },
           {
-            "group": "市场数据",
+            "group": "发现与定价",
             "pages": [
               "zh/market-data/feature",
               "zh/market-data/price",
@@ -114,7 +112,7 @@
             ]
           },
           {
-            "group": "交易",
+            "group": "购买与支付",
             "pages": [
               "zh/trading/flow",
               "zh/trading/support-chain",
@@ -124,13 +122,11 @@
             ]
           },
           {
-            "group": "计划",
+            "group": "卖家指南",
             "pages": [
               "zh/programs/listing-standard",
               "zh/programs/fee-model",
-              "zh/programs/promotion",
-              "zh/programs/data-feedback",
-              "zh/programs/referral-program"
+              "zh/programs/promotion"
             ]
           },
           {
@@ -161,9 +157,9 @@
     ]
   },
   "logo": {
-    "size": 20,
-    "light": "/logo/deshop-logo.svg",
-    "dark": "/logo/deshop-logo.svg"
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg",
+    "href": "https://deshop.space"
   },
   "navbar": {
     "links": [

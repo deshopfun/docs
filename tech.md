@@ -1,31 +1,20 @@
 ---
-title: "Technology Stack"
-description: "Decentralized open source product display and trading platform"
+title: "Technology"
+description: "How DeShop supports listings, orders, and non-custodial payment matching."
 ---
 
-**DeShop** is a Web3-native decentralized digital asset exchange platform. Users connect their own wallets to view balances and trade directly, without relying on a centralized custodian to hold their funds. The project ships with native support for multiple major blockchains, and the frontend is built with Next.js 16 + React 19, styled with Tailwind CSS 4 and shadcn/ui for a modern, responsive experience.
+## Application architecture
 
-Live demo: **[deshop.space](https://deshop.space)**
+- The **Next.js frontend** provides discovery, accounts, seller tools, cart, checkout, payment, orders, chat, and notifications.
+- **deshopserver**, built with Go and Gin, stores marketplace data and coordinates product and order workflows.
+- The shared **node service** fetches CoinGecko prices, scans supported chains, and matches deposits to orders.
 
-## ✨ Key Features
+## Payment updates
 
-- 🔗 **Multi-chain wallet connection** — One-click wallet connection for EVM chains (MetaMask, OKX Wallet, etc.) via [Reown AppKit](https://reown.com/appkit) (formerly WalletConnect) + [wagmi](https://wagmi.sh/) / [viem](https://viem.sh/)
-- 🌐 **Multi-chain asset support** — Native integration for reading and transacting assets across:
-  - EVM chains (Ethereum & compatible networks) — `ethers` / `viem` / `wagmi`
-  - Solana — `@solana/web3.js`
-  - TON — `@ton/core` / `@ton/crypto` / `@ton/ton`
-  - Bitcoin — `bitcoinjs-lib` / `bip32` / `bip39` / `ecpair` / `tiny-secp256k1`
-  - Tron — `tronweb`
-  - XRP Ledger — `xrpl`
-  - Bitcoin Cash & related chains — `mainnet-js`
-- 📡 **Real-time market data** — Built-in WebSocket connection for live price feeds and order status updates
-- 🎨 **Modern UI** — Tailwind CSS 4 + shadcn/ui + Radix UI, complemented by `lucide-react` icons and `swiper` carousels
-- 🗂️ **Lightweight state management** — [Zustand](https://zustand-demo.pmnd.rs/) for global state, [TanStack Query](https://tanstack.com/query) for async data fetching and caching
-- 🌍 **Localization-ready** — Ships with `country-flag-icons` for easy multi-region/multi-language expansion
-- 📱 **QR code support** — Integrated `qrcode.react` for displaying wallet addresses, payment info, and more
-- 🔒 **Security-conscious** — `dompurify` sanitizes rich-text content against XSS, `decimal.js` ensures precise monetary calculations
-- 🐳 **Containerized deployment** — Comes with a `Dockerfile`, `docker-compose.yml` and `deploy.sh` for one-command deployment
+The backend communicates with the node service through the `deshopWs` WebSocket for deposit events. Buyer-facing pages commonly poll the backend for payment and order status; DeShop does not present a live market-data feed.
 
----
+## Trust boundary
 
-[Live Site](https://deshop.space) · [Report an Issue](https://github.com/deshopfun/deshop/issues) · [Submit a PR](https://github.com/deshopfun/deshop/pulls)
+Payments go from a buyer wallet to the seller's configured receiving address. DeShop records and matches payment evidence but does not custody or forward funds.
+
+<Note>DeShop has no CryptoPayServer integration. Its payment flow uses the shared node service and direct on-chain transfers.</Note>

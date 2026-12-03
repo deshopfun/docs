@@ -14,8 +14,11 @@
 
 ## Terminology
 
-{/* Add product-specific terms and preferred usage */}
-{/* Example: Use "workspace" not "project", "member" not "user" */}
+- Describe DeShop as a decentralized digital-goods marketplace, not an exchange or trading platform.
+- Use **seller** and **buyer** for marketplace participants.
+- Use **variant** for a purchasable SKU or option; `position` is only its sort-order field.
+- Use **Featured** for listings marked with `is_promote`; do not imply paid promotion.
+- Use **non-custodial** to explain that buyers pay sellers directly on-chain.
 
 ## Style preferences
 
